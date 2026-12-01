@@ -1,0 +1,15 @@
+{
+  "mac": "B4:BF:E9:11:50:74",
+  "description": "DiCentre4AI",
+  "indoor_outdoor": "1",
+  "firmware_version": "v1.0.0",
+  "wifi": {
+    "ssid": "LABO_BIO",
+    "password": "@ccessLABO"
+  },
+  "gps": {
+    "lat": 14.6823,
+    "lon": -17.46516
+  },
+  "sampling_rate": 300
+}
