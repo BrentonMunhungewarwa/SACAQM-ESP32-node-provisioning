@@ -1,0 +1,15 @@
+{
+  "mac": "04:B2:47:82:50:78",
+  "description": "Grove Road Sensor 2",
+  "indoor_outdoor": "0",
+  "firmware_version": "v1.0.0",
+  "wifi": {
+    "ssid": "VM8836666",
+    "password": "xskmbxSSy4gx"
+  },
+  "gps": {
+    "lat": 53.82514,
+    "lon": -1.572239
+  },
+  "sampling_rate": 300
+}
