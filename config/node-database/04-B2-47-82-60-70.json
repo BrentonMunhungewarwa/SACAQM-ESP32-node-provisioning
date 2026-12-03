@@ -1,0 +1,15 @@
+{
+  "mac": "04:B2:47:82:60:70",
+  "description": "SYNERGIA Leeds 45",
+  "indoor_outdoor": "0",
+  "firmware_version": "v1.0.0",
+  "wifi": {
+    "ssid": "kandynet",
+    "password": "gaudete2025!"
+  },
+  "gps": {
+    "lat": 53.78894,
+    "lon": -1.380424
+  },
+  "sampling_rate": 300
+}
