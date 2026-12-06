@@ -1,0 +1,15 @@
+{
+  "mac": "04:B2:47:82:69:C8",
+  "description": "SYNERGIA Leeds 52",
+  "indoor_outdoor": "0",
+  "firmware_version": "v1.0.0",
+  "wifi": {
+    "ssid": "BT-G7F63Z",
+    "password": "CQhfTF6QNGuLqg"
+  },
+  "gps": {
+    "lat": 53.83057,
+    "lon": -1.643368
+  },
+  "sampling_rate": 300
+}
