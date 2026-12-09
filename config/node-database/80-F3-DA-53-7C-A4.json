@@ -1,0 +1,15 @@
+{
+  "mac": "80:F3:DA:53:7C:A4",
+  "description": "Test 2 09 December",
+  "indoor_outdoor": "0",
+  "firmware_version": "v1.0.0",
+  "wifi": {
+    "ssid": "itest2",
+    "password": "12345678"
+  },
+  "gps": {
+    "lat": -25.6786,
+    "lon": 28.27307
+  },
+  "sampling_rate": 300
+}
