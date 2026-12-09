@@ -1,0 +1,15 @@
+{
+  "mac": "80:F3:DA:53:C6:18",
+  "description": "Test 09 dec",
+  "indoor_outdoor": "0",
+  "firmware_version": "v1.0.0",
+  "wifi": {
+    "ssid": "iSERT Wi-Fi",
+    "password": "iSERT 123"
+  },
+  "gps": {
+    "lat": -25.67859,
+    "lon": 28.27311
+  },
+  "sampling_rate": 300
+}
