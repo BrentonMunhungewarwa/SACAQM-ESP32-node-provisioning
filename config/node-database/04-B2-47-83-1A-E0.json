@@ -1,0 +1,15 @@
+{
+  "mac": "04:B2:47:83:1A:E0",
+  "description": "Isert inside chamber",
+  "indoor_outdoor": "0",
+  "firmware_version": "v1.0.0",
+  "wifi": {
+    "ssid": "itest2",
+    "password": "12345678"
+  },
+  "gps": {
+    "lat": -25.6786,
+    "lon": 28.27308
+  },
+  "sampling_rate": 300
+}
