@@ -1,0 +1,15 @@
+{
+  "mac": "EC:E3:34:1B:A4:30",
+  "description": "DiCentre4AI CURI",
+  "indoor_outdoor": "1",
+  "firmware_version": "v1.0.0",
+  "wifi": {
+    "ssid": "CURI",
+    "password": "@ccessPointNIC"
+  },
+  "gps": {
+    "lat": 14.68237,
+    "lon": -17.46499
+  },
+  "sampling_rate": 300
+}
