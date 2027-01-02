@@ -1,0 +1,15 @@
+{
+  "mac": "28:56:2F:4A:7F:50",
+  "description": "SYNERGIA Leeds 31",
+  "indoor_outdoor": "0",
+  "firmware_version": "v1.0.0",
+  "wifi": {
+    "ssid": "VM9997413",
+    "password": "cvWtqtwG4hjd"
+  },
+  "gps": {
+    "lat": 53.82658,
+    "lon": -1.693696
+  },
+  "sampling_rate": 300
+}
