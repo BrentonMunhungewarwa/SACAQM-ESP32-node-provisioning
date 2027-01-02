@@ -1,0 +1,15 @@
+{
+  "mac": "EC:E3:34:1B:79:90",
+  "description": "SYNERGIA Leeds 56",
+  "indoor_outdoor": "0",
+  "firmware_version": "v1.0.0",
+  "wifi": {
+    "ssid": "SKY272C3",
+    "password": "YDWFSQBLTR"
+  },
+  "gps": {
+    "lat": 53.86435,
+    "lon": -1.617688
+  },
+  "sampling_rate": 300
+}
